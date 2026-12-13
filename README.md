@@ -1,1 +1,5 @@
-# Research Atlas
+# 数学研究公开展示 · Research Atlas
+
+这里汇集可公开的数学研究成果与论文。
+
+目前暂无公开条目。
